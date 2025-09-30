@@ -1,0 +1,10 @@
+.header{
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+.logo{
+    width: 8vw;
+    height: auto;
+    border-radius: 50%;
+}

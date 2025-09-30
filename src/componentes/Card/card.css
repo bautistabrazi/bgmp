@@ -1,0 +1,75 @@
+.div-card{
+    display: grid;
+    grid-template-columns: 15vw auto;
+    width: 100%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin: 1vw 1vw;
+    overflow: hidden;
+    background-color: #e9cd9d;
+    max-width: 40vw;
+    border-radius: 0.5rem;
+    transition: 0.25s ease;
+    cursor: pointer;
+}
+
+
+.div-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+    background-color: #f7b645;
+}
+
+.caracteristicas{
+    display: grid;
+    grid-template-rows: auto auto auto;
+    padding: 1rem;
+}
+.imagen{
+    width: 100%;
+    height: auto;
+    display: block;
+    padding: 0.5rem;
+    border-radius: 1rem;
+}
+
+.titulo{
+    font-size: 1.2rem;
+}
+
+.descripcion{
+    font-size: 1rem;
+}
+.precio{
+    font-size: 1.2rem;
+}
+
+.section-caracteristicas{
+    justify-content: space-around;
+    align-items: center;
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+.boton {
+    background-color: #8c6b3f; 
+    color: #fff;               
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.625rem 1.25rem;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.boton:hover {
+    background-color: #a17b52; 
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+}
+
+.boton:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
